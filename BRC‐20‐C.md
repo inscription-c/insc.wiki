@@ -1,5 +1,3 @@
-# BRC-20-C
-
 Nowadays, people are crazy about minting inscriptions on Bitcoin. However, most inscriptions they mint are BRC-20 tokens, which use an application protocol based on the original inscription protocol. Minting BRC-20 tokens on Bitcoin is so appealing because of its fairness and narratives. All participants must pay a fee to mint and follow the transaction ordering rules on the chain.
 
 Unlike BRC-20, BRC-20-C currently only needs two operations: deploy and mint. The "deploy" operation means creating a new BRC-20-C token. The "mint" operation means minting a BRC-20-C token. After the inscription of the "mint" operation is revealed on Bitcoin, it will be locked and can only be transferred on the circulating chain.
