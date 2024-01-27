@@ -41,3 +41,4 @@ For developers, please refer to the following documents:
 - [Installation](https://github.com/inscription-c/insc/wiki/Installation), which introduced how to install the INS-C node.
 - [Run INS-C Node](#), which introduced how to run the INS-C node.
 - [Deploy Inscription](#), which introduced how to deploy an inscription on Bitcoin.
+- [HTTP API Reference](https://github.com/inscription-c/insc/wiki/HTTP-API-Reference), which introduced the HTTP API of INS-C node.
