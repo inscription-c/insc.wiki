@@ -1,6 +1,3 @@
-# Inscription
-
-
 **Inscription-contractualized protocol**, abbreviated as **ins-c**, which is the foundation of all other application protocols:
 
 - First, a tapscript is created to store the inscription content.
@@ -54,4 +51,4 @@ Most tags are compatible with the [ordinal inscription protocol](https://docs.or
 
 In the inscription content, it is possible to store arbitrary data. However, using a common protocol can enhance its functionality and interoperability. Therefore, we have predefined some **application protocols** for ins-c :
 
-- [BRC-20-C](./brc-20-c.md): A BRC-20 compatible token protocol.
+- [BRC-20-C](https://github.com/inscription-c/insc/wiki/BRC%E2%80%9020%E2%80%90C): A BRC-20 compatible token protocol.
