@@ -1,6 +1,3 @@
-# HTTP API Reference
-
-
 ## String Format Rules
 
 - `0xFFFFFF...i0` , all fields represent the **inscription ID** will start with 32 bytes of hex string and then concat an `i` and a number, which the 32 bytes of hex string is the transaction hash and the number is the index of the output. In a simple word, it is the outpoint of the inscription.
@@ -352,37 +349,3 @@ Query the datetime calculated from the timestamp of the latest block.
 ### GET /search/:query
 
 Redirect to the specific object query API according to a regex rule, similar to the  search function in most blockchain explorers.
-
-### GET /output/:satpoint
-
-Query a specific UTXO object by its satpoint/outpoint.
-
-#### Parameters
-
-- `satpoint: string` , **required**, an outpoint string that looks like `0xFFFFFF...:0` .
-
-#### Response
-
-```json
-{
-    "value": 560,
-    "script_pubkey": "OP_PUSH ...",
-    "address": "bc1p...",
-    "transaction": "0xFFF...",
-    "sat_ranges": [
-        [123, 123],
-        [123, 123],
-        ...
-    ],
-    "inscriptions": null,
-    "runes": null
-}
-```
-
-- `value: string` , the value of the UTXO.
-- `script_pubkey: string` the ASM of the script public key.
-- `address: string` , **optional**, the address hold the UTXO.
-- `transaction: string` , the transaction hash the UTXO belongs to.
-- `sat_ranges: number[][]` **optional**, the outpoints of the commit/reveal transactions of an inscription if the UTXO contains one, which can be understood as the life cycle of an inscription.
-- `inscriptions: string[]` , the list of inscription IDs the UTXO refers to, not used in the **ins-c** protocol for now.
-- `runes` , rune protocol field, not used in the **ins-c** protocol for now.
