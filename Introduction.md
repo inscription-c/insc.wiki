@@ -1,6 +1,3 @@
-# Introduction
-
-
 ## The Real Inscription of All Blockchain
 
 Each sat on Bitcoin is like a gemstone made up of binary, protected by its locking script individually. It is nearly impossible for anyone to steal multiple sats at once. Therefore, these inscribed sats genuinely deserve the name "inscription". However, what sets Bitcoin apart from other chains?
@@ -36,11 +33,11 @@ In INS-C, all assets are real inscriptions that can only be minted on Bitcoin. H
 
 For further reading about INS-C, please read the following documents:
 
-- [Inscription](./data-structure/inscription.md), which introduced the inscription data structure.
-- [BRC-20-C](./application-protocol/brc-20-c.md), which introduced the first application protocol on INS-C.
+- [Inscription](https://github.com/inscription-c/insc/wiki/Inscription), which introduced the inscription data structure.
+- [BRC‐20‐C](https://github.com/inscription-c/insc/wiki/BRC%E2%80%9020%E2%80%90C), which introduced the first application protocol on INS-C.
 
 For developers, please refer to the following documents:
 
-- [Installation](./node-guide/installation.md), which introduced how to install the INS-C node.
-- [Run INS-C Node](./node-guide/run-node.md), which introduced how to run the INS-C node.
-- [Deploy Inscription](./node-guide/deploy-inscription.md), which introduced how to deploy an inscription on Bitcoin.
+- [Installation](https://github.com/inscription-c/insc/wiki/Installation), which introduced how to install the INS-C node.
+- [Run INS-C Node](#), which introduced how to run the INS-C node.
+- [Deploy Inscription](#), which introduced how to deploy an inscription on Bitcoin.
