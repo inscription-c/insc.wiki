@@ -5,4 +5,4 @@
 - Node Guide
   - [Installation](https://github.com/inscription-c/insc/wiki/Installation)
   - [HTTP API Reference](https://github.com/inscription-c/insc/wiki/HTTP-API-Reference)
-- [Contributing to C-INS](https://github.com/inscription-c/insc/wiki/Contributing-to-C-INS)
+- [Contributing to C-INS](https://github.com/inscription-c/insc/wiki/Contributing-to-C%E2%80%90INS)
