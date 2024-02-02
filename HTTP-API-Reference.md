@@ -35,7 +35,7 @@ Query the attributes of a specific inscription object.
   "satpoint": "0xFFF...:0",
   "timestamp": 1234567890123,
   "dst_chain": "ckb",
-  "content_protocol": "BRC-20-C",
+  "content_protocol": "C-BRC-20",
   "parent": null,
   "children": null,
   "rune": null,
@@ -57,10 +57,10 @@ Query the attributes of a specific inscription object.
 - `timestamp: number`, the timestamp of the block where the inscription belongs.
 - `dst_chain: string`, the target layer two network which the inscription will circulate on.
 - `content_protocol: string`, the application protocol which the inscription content follows.
-- `parent` , **optional** , the ID of the parent inscription, not used in the **ins-c** protocol for now.
-- `children` , **optional** , a list of IDs of the children inscription, not used in the **ins-c** protocol for now.
-- `rune` , **optional** , rune protocol field, not used in the **ins-c** protocol for now.
-- `sat` , **optional** , the ordinal of the UTXO containing the inscription, not used in the **ins-c** protocol for now.
+- `parent` , **optional** , the ID of the parent inscription, not used in the **c-ins** protocol for now.
+- `children` , **optional** , a list of IDs of the children inscription, not used in the **c-ins** protocol for now.
+- `rune` , **optional** , rune protocol field, not used in the **c-ins** protocol for now.
+- `sat` , **optional** , the ordinal of the UTXO containing the inscription, not used in the **c-ins** protocol for now.
 
 
 ### GET /content/:inscription_id
@@ -135,24 +135,24 @@ Query batch of inscriptions in a specific block, default 100 per page.
 - `more: bool` , indicates if the next page exists.
 - `inscriptions: string[]` , the list of inscription IDs on the current page.
 
-## BRC-20-C
+## C-BRC-20
 
-These APIs are used to query BRC-20-C token objects.
+These APIs are used to query C-BRC-20 token objects.
 
 ### GET /brc20c/token/:ticker_id
 
-Query the attributes of a specific BRC-20-C token object.
+Query the attributes of a specific C-BRC-20 token object.
 
 #### Parameters
 
-- `ticker_id: string` , **required**, the ID of the BRC-20-C token.
+- `ticker_id: string` , **required**, the ID of the C-BRC-20 token.
 
 #### Response
 
 ```json
 {
     "ticker_id": "0xFFFFFF...i0",
-    "ticker": "ins-c",
+    "ticker": "c-ins",
     "chain": "ckb",
     "total_supply": "21000000",
     "circulating_supply": "10000000",
@@ -169,7 +169,7 @@ Query the attributes of a specific BRC-20-C token object.
 
 ### GET /brc20c/tokens/:ticker/:page
 
-Query batch of BRC-20-C token objects, default 100 per page.
+Query batch of C-BRC-20 token objects, default 100 per page.
 
 #### Parameters
 
@@ -185,7 +185,7 @@ Query batch of BRC-20-C token objects, default 100 per page.
     "tokens": [
         {
             "ticker_id": "0xFFFFFF...i0",
-            "ticker": "ins-c",
+            "ticker": "c-ins",
             "chain": "ckb",
             "total_supply": "21000000",
             "circulating_supply": "10000000",
@@ -202,11 +202,11 @@ Query batch of BRC-20-C token objects, default 100 per page.
 
 ### GET /brc20c/mint-history/:ticker_id/:page
 
-Query the mint history of a specific BRC-20-C token.
+Query the mint history of a specific C-BRC-20 token.
 
 #### Parameters
 
-- `ticker_id: string` , **required**, the ID of the BRC-20-C token.
+- `ticker_id: string` , **required**, the ID of the C-BRC-20 token.
 - `page: number` , **optional**, the current page number, default the first page.
 
 #### Response
@@ -274,11 +274,11 @@ Query the mint history of a specific address.
 
 ### GET /brc20c/holders/:ticker_id/:page
 
-Query the holder list of a specific BRC-20-C token.
+Query the holder list of a specific C-BRC-20 token.
 
 #### Parameters
 
-- `ticker_id: string` , **required**, the ID of the BRC-20-C token.
+- `ticker_id: string` , **required**, the ID of the C-BRC-20 token.
 - `page: number` , **optional**, the current page number, default the first page.
 
 #### Response
