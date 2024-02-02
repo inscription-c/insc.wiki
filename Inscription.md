@@ -17,8 +17,8 @@ A text-type inscription is a tapscript like the following:
 OP_FALSE
 OP_IF
   OP_PUSH "ins-c"
-  OP_PUSH 10000
-  OP_PUSH { "chain_type": 309, "unlocker": "0xf1ef61b6977508d9ec56fe43399a01e576086a76cf0f7c687d1418335e8c401f" }
+  OP_PUSH -1
+  OP_PUSH { "type": "blockchain", "chain": 309, "contract": "0xf1ef61b6977508d9ec56fe43399a01e576086a76cf0f7c687d1418335e8c401f" }
   OP_PUSH 1
   OP_PUSH "text/plain;charset=utf-8"
   OP_PUSH 0
@@ -35,9 +35,7 @@ OP_ENDIF
 
 Most tags are compatible with the [ordinal inscription protocol](https://docs.ordinals.com/inscriptions.html#fields). However, due to the layer two nature of ins-c inscription, some tags will be ignored in an on-chain environment. The following list shows all the tags and their meanings:
 
-- `10000` means `unlock_condition`, a necessary tag indicating the inscription's circulating chain. The JSON may include additional fields, but it must also include these two fields:
-  - A `chain_type` field, which should follow the `Coin Type` column in [SLIP-0044]() proposal.
-  - A `unlocker` field, which indicates the unlocker address, public key, or script hash, should be able to interpret the circulating chain.
+- `-1` means `c_ins_description`, which is stored as `0x2D31` in tapscript. This tag is essential for indicating the circulating information of the inscription. Its value is in JSON format, and further details will be explained later.
 - `1` means `content-type`, which refers to the MIME type of the inscription content.
 - `2` will be ignored for now.
 - `3` will be ignored for now.
@@ -46,6 +44,16 @@ Most tags are compatible with the [ordinal inscription protocol](https://docs.or
 - `9` means `content_encoding`, which refers to how the inscription content encoding.
 - `11` will be ignored for now.
 - `0` means `content`, which refers to the main content of the inscription; if the content exceeds the 520 bytes limit of tapscript, it should be split into multiple `OP_PUSH`.
+
+### C-INS Description
+
+The value of this field must include a required field called `type`. The remaining fields should be provided based on the different types:
+
+- When the `type` is set to `ordinals`, no other fields need to be provided. The inscription can be handled as an ordinal inscription.
+- When the `type` is set to `blockchain`, the following fields are required:
+  - A `chain` field indicating the circulating chain of the inscription.
+  - A `contract` field indicating the contract of the inscription on the circulating chain.
+
 
 ## Application protocol
 
