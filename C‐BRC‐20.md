@@ -10,7 +10,7 @@ First, A "deploy" operation is required to deploy a new BRC-20-C token. After de
 
 ```json
 {
-  "p": "brc-20-c",
+  "p": "c-brc-20",
   "op": "deploy",
   "tick": "ins-c",
   "max": "21000000",
@@ -26,28 +26,11 @@ First, A "deploy" operation is required to deploy a new BRC-20-C token. After de
 | tick | Yes       | Ticker     | The token name has no length limit and can be duplicated. Characters should be limited to `0-9a-z` and `-`. |
 |  max | Yes       | Max supply | Total supply of the token.                                                                                  |
 |  lim | No        | Mint limit | Output limit for each minting.                                                                              |
-|  dec | No        | Decimals   | Decimals, the default value is 18.                                                                              |
+|  dec | No        | Decimals   | Decimals, the default value is 18.                                                                          |
 
-### Mint
+### Mint & Transfer
 
-After deploying the token, it can be minted on Bitcoin with a `mint` operation.
+These actions should be implemented on a circulating chain using a smart contract. There is no limit to the detail in the implementation, but C-INS does have some recommended practices:
 
-```json
-{
-  "p": "brc-20-c",
-  "op": "mint",
-  "tkid": "0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF...",
-  "tick": "ins-c",
-  "amt": "1000",
-  "to": "bc1p.../ckb1..."
-}
-```
-
-|  Key | Required? | Full Name  | Description                                                                        |
-|-----:|:----------|:-----------|:-----------------------------------------------------------------------------------|
-|    p | Yes       | Protocol   | Same as above.                                                                     |
-|   op | Yes       | Operation  | Same as above.                                                                     |
-| tkid | Yes       | Ticker ID  | The unique identifier between different tickers.                                   |
-| tick | Yes       | Ticker     | Same as above.                                                                     |
-|  amt | Yes       | Amount     | The amount in this `mint` operation must equal or less than the `lim` .         |
-|   to | No        | To Address | The recipient address can be an arbitrary string and is parsed by layer two nodes. |
+- The contract should be capable of storing the Inscription ID on Bitcoin and providing an API for retrieval.
+- The minting process should be as fair as possible.
