@@ -41,7 +41,7 @@ Within this mixed ledger paradigm, all assets are inscriptions that can only be 
 For further reading about C-INS, please read the following documents:
 
 - [Inscription](./data-structure/inscription.md), which introduced the inscription data structure.
-- [C-BRC-20](./application-protocol/c-brc-20.md), which introduced the first application protocol on C-INS.
+- [C-BRC-20](./application-protocol/C‐BRC‐20.md), which introduced the first application protocol on C-INS.
 
 For developers, please refer to the following documents:
 
