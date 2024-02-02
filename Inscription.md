@@ -54,6 +54,8 @@ The value of this field must include a required field called `type`. The remaini
   - A `chain` field indicates the circulating chain of the inscription, which should follow the Coin Type column in [SLIP-0044](https://github.com/inscription-c/insc/wiki/Inscription/4491faf434b9af97ad81be0c2557fe4b09a55581) proposal.
   - A `contract` field indicates the contract of the inscription on the circulating chain, which should be able to interpret the circulating chain, whether it is an address or a hash.
 
+In addition to the fields mentioned above, each project has the flexibility to include additional fields for its specific purpose. The only restriction is that the size of the script element cannot exceed 520 bytes.
+
 
 ## Application protocol
 
