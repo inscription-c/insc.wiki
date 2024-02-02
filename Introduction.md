@@ -26,7 +26,19 @@ When people discuss inscription, they are referring to the assets on Bitcoin. Th
 
 As a team in the Bitcoin ecosystem, our goal is to improve Bitcoin from every possible angle. With this key objective in mind, we propose the **Contractualized-Inscription Protocol (C-INS)** as a solution for the issues mentioned above.
 
-As the successor to the Ordinals Inscription protocol, C-INS insists the most valuable essence which all assets are stored on Bitcoin, and it is fully compatible with the Ordinals Inscription; any existing Ordinals Inscription can be upgraded to C-INS. However, once an asset is created on Bitcoin, it becomes naturally locked and can only be unlocked on a layer two blockchain. With recent advancements in layer two technology, supporting a smart contract environment with "Turing completeness" and higher transaction throughput has become common. As a result, C-INS assets not only solved the issues of the Ordinals Inscription but also benefited from the progress made by various layer two networks.
+### Compatibility and Upgradability
+
+As the successor to the Ordinals Inscription protocol, C-INS insists the most valuable essence which all assets are stored on Bitcoin, and it is fully compatible with the Ordinals Inscription; any existing Ordinals Inscription can be upgraded to C-INS.
+
+### Powerful Composability
+
+Once an C-INS asset is created on Bitcoin, it becomes naturally locked and can only be unlocked on a layer two blockchain. With recent advancements in layer two technology, supporting a smart contract environment with "Turing completeness" and higher transaction throughput has become common. As a result, C-INS assets not only solved the issues of the Ordinals Inscription but also benefited from the progress made by various layer two networks.
+
+### About Fair Launch
+
+Nowadays, the concept of a "fair launch" is widely accepted in the Bitcoin community because it aligns with the nature of the Ordinals Inscription. It means that anybody or any team must participate in the launch process fairly. Each inscription carries the same minting price; everyone begins minting simultaneously, and everyone has an equal opportunity to mint.
+
+However, in C-INS, a "fair launch" appears more as an option rather than a requirement due to the power of smart contract. Therefore, we must clarify that the recommended approach for launching a C-INS asset is still through a "fair launch". It upholds what people truly value and remains the most effective way to ensure asset value.
 
 
 ## A New Paradigm for A New Era
