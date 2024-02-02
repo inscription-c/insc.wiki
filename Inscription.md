@@ -51,8 +51,8 @@ The value of this field must include a required field called `type`. The remaini
 
 - When the `type` is set to `ordinals`, no other fields need to be provided. The inscription can be handled as an ordinal inscription.
 - When the `type` is set to `blockchain`, the following fields are required:
-  - A `chain` field indicating the circulating chain of the inscription.
-  - A `contract` field indicating the contract of the inscription on the circulating chain.
+  - A `chain` field indicates the circulating chain of the inscription, which should follow the Coin Type column in [SLIP-0044](https://github.com/inscription-c/insc/wiki/Inscription/4491faf434b9af97ad81be0c2557fe4b09a55581) proposal.
+  - A `contract` field indicates the contract of the inscription on the circulating chain, which should be able to interpret the circulating chain, whether it is an address or a hash.
 
 
 ## Application protocol
