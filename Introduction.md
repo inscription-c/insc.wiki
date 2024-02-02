@@ -40,12 +40,12 @@ Within this mixed ledger paradigm, all assets are inscriptions that can only be 
 
 For further reading about C-INS, please read the following documents:
 
-- [Inscription](./data-structure/inscription.md), which introduced the inscription data structure.
-- [C-BRC-20](./application-protocol/C‐BRC‐20.md), which introduced the first application protocol on C-INS.
+- [Inscription](https://github.com/inscription-c/insc/wiki/Inscription), which introduced the inscription data structure.
+- [C-BRC-20](https://github.com/inscription-c/insc/wiki/C%E2%80%90BRC%E2%80%9020), which introduced the first application protocol on C-INS.
 
 For developers, please refer to the following documents:
 
-- [Installation](./node-guide/installation.md), which introduced how to install the C-INS node.
-- [Run C-INS Node](./node-guide/run-node.md), which introduced how to run the C-INS node.
-- [Deploy Inscription](./node-guide/deploy-inscription.md), which introduced how to deploy an inscription on Bitcoin.
-- [HTTP API Reference](./node-guide/http-api.md), which introduced the HTTP API of C-INS node.
+- [Installation](https://github.com/inscription-c/insc/wiki/Installation), which introduced how to install the C-INS node.
+- [Run C-INS Node](#), which introduced how to run the C-INS node.
+- [Deploy Inscription](#), which introduced how to deploy an inscription on Bitcoin.
+- [HTTP API Reference](https://github.com/inscription-c/insc/wiki/HTTP-API-Reference), which introduced the HTTP API of C-INS node.
