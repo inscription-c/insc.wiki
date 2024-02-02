@@ -59,4 +59,4 @@ The value of this field must include a required field called `type`. The remaini
 
 In the inscription content, it is possible to store arbitrary data. However, using a common protocol can enhance its functionality and interoperability. Therefore, we have predefined some **application protocols** for c-ins :
 
-- [C-BRC-20](https://github.com/inscription-c/insc/wiki/BRC%E2%80%9020%E2%80%90C): A BRC-20 compatible token protocol.
+- [C-BRC-20](https://github.com/inscription-c/insc/wiki/C%E2%80%90BRC%E2%80%9020): A BRC-20 compatible token protocol.
