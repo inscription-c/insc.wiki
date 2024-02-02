@@ -12,7 +12,7 @@ First, A "deploy" operation is required to deploy a new C-BRC-20 token. After de
 {
   "p": "c-brc-20",
   "op": "deploy",
-  "tick": "ins-c",
+  "tick": "c-ins",
   "max": "21000000",
   "lim": "1000",
   "dec": "...."
