@@ -1,7 +1,3 @@
-# HTTP API Reference
-
-[[toc]]
-
 ## String Format Rules
 
 - `0xFFFFFF...i0` , all fields represent the **inscription ID** will start with 32 bytes of hex string and then concat an `i` and a number, which the 32 bytes of hex string is the transaction hash and the number is the index of the output. In a simple word, it is the outpoint of the inscription.
